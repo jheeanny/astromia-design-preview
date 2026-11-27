@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Astromia · The Keepsake Almanac · design preview</title>
+<style>
+  :root { --bone:#F4EEE3; --parchment:#E8DDC9; --ink:#1B1A17; --ink2:#433E37; --copper:#754A22; --oxblood:#5A2028; --sand:#CDBB9C; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: #D9CFBD; color: var(--ink); font: 15px/1.5 Georgia, "Times New Roman", serif; }
+  header { position: sticky; top: 0; z-index: 5; background: var(--bone); border-bottom: 1px solid var(--sand); }
+  .bar { max-width: 1440px; margin: 0 auto; padding: 10px 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 24px; }
+  .bar h1 { margin: 0; font-size: 16px; font-weight: 600; letter-spacing: .01em; }
+  .bar h1 small { display: block; font-size: 12px; font-weight: 400; color: var(--ink2); }
+  nav { display: flex; flex-wrap: wrap; gap: 4px; margin-left: auto; font-family: system-ui, "Segoe UI", sans-serif; }
+  nav a { padding: 7px 12px; border: 1px solid var(--sand); border-radius: 3px; color: var(--ink); text-decoration: none; font-size: 13px; }
+  nav a:hover { border-color: var(--ink); }
+  nav a.on { background: var(--oxblood); border-color: var(--oxblood); color: var(--bone); }
+  main { padding: 28px 12px 56px; }
+  .board { display: none; margin: 0 auto; max-width: var(--maxw); background: var(--bone); box-shadow: 0 8px 32px rgba(27,26,23,.18); }
+  .board.on { display: block; }
+  .board img { display: block; width: 100%; height: auto; }
+  footer { max-width: 760px; margin: 0 auto; padding: 0 20px 40px; font-size: 13px; color: var(--ink2); text-align: center; }
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <h1>Astromia · The Keepsake Almanac<small>Homepage redesign, design preview · 27 Nov 2026</small></h1>
+    <nav aria-label="Boards">
+      <a href="#mobile" data-tab="mobile">Mobile</a>
+      <a href="#desktop" data-tab="desktop">Desktop</a>
+      <a href="#flow" data-tab="flow">Purchase flow</a>
+      <a href="#style" data-tab="style">Style guide</a>
+      <a href="#hero" data-tab="hero">Hero detail</a>
+    </nav>
+  </div>
+</header>
+<main>
+    <section id="mobile" class="board" style="--maxw:430px" aria-label="Mobile">
+      <img src="img/mobile-01.webp" width="780" height="3200" loading="eager" decoding="async" alt="Mobile, part 1 of 10">
+      <img src="img/mobile-02.webp" width="780" height="3200" loading="lazy" decoding="async" alt="Mobile, part 2 of 10">
+      <img src="img/mobile-03.webp" width="780" height="3200" loading="lazy" decoding="async" alt="Mobile, part 3 of 10">
+      <img src="img/mobile-04.webp" width="780" height="3200" loading="lazy" decoding="async" alt="Mobile, part 4 of 10">
+      <img src="img/mobile-05.webp" width="780" height="3200" loading="lazy" decoding="async" alt="Mobile, part 5 of 10">
+      <img src="img/mobile-06.webp" width="780" height="3200" loading="lazy" decoding="async" alt="Mobile, part 6 of 10">
+      <img src="img/mobile-07.webp" width="780" height="3200" loading="lazy" decoding="async" alt="Mobile, part 7 of 10">
+      <img src="img/mobile-08.webp" width="780" height="3200" loading="lazy" decoding="async" alt="Mobile, part 8 of 10">
+      <img src="img/mobile-09.webp" width="780" height="3200" loading="lazy" decoding="async" alt="Mobile, part 9 of 10">
+      <img src="img/mobile-10.webp" width="780" height="2911" loading="lazy" decoding="async" alt="Mobile, part 10 of 10">
+    </section>
+    <section id="desktop" class="board" style="--maxw:1440px" aria-label="Desktop">
+      <img src="img/desktop-01.webp" width="2880" height="2400" loading="eager" decoding="async" alt="Desktop, part 1 of 11">
+      <img src="img/desktop-02.webp" width="2880" height="2400" loading="lazy" decoding="async" alt="Desktop, part 2 of 11">
+      <img src="img/desktop-03.webp" width="2880" height="2400" loading="lazy" decoding="async" alt="Desktop, part 3 of 11">
+      <img src="img/desktop-04.webp" width="2880" height="2400" loading="lazy" decoding="async" alt="Desktop, part 4 of 11">
+      <img src="img/desktop-05.webp" width="2880" height="2400" loading="lazy" decoding="async" alt="Desktop, part 5 of 11">
+      <img src="img/desktop-06.webp" width="2880" height="2400" loading="lazy" decoding="async" alt="Desktop, part 6 of 11">
+      <img src="img/desktop-07.webp" width="2880" height="2400" loading="lazy" decoding="async" alt="Desktop, part 7 of 11">
+      <img src="img/desktop-08.webp" width="2880" height="2400" loading="lazy" decoding="async" alt="Desktop, part 8 of 11">
+      <img src="img/desktop-09.webp" width="2880" height="2400" loading="lazy" decoding="async" alt="Desktop, part 9 of 11">
+      <img src="img/desktop-10.webp" width="2880" height="2400" loading="lazy" decoding="async" alt="Desktop, part 10 of 11">
+      <img src="img/desktop-11.webp" width="2880" height="1688" loading="lazy" decoding="async" alt="Desktop, part 11 of 11">
+    </section>
+    <section id="flow" class="board" style="--maxw:2374px" aria-label="Purchase flow">
+      <img src="img/flow-01.webp" width="4748" height="2400" loading="eager" decoding="async" alt="Purchase flow, part 1 of 3">
+      <img src="img/flow-02.webp" width="4748" height="2400" loading="lazy" decoding="async" alt="Purchase flow, part 2 of 3">
+      <img src="img/flow-03.webp" width="4748" height="228" loading="lazy" decoding="async" alt="Purchase flow, part 3 of 3">
+    </section>
+    <section id="style" class="board" style="--maxw:2400px" aria-label="Style guide">
+      <img src="img/style-01.webp" width="4800" height="2400" loading="eager" decoding="async" alt="Style guide, part 1 of 4">
+      <img src="img/style-02.webp" width="4800" height="2400" loading="lazy" decoding="async" alt="Style guide, part 2 of 4">
+      <img src="img/style-03.webp" width="4800" height="2400" loading="lazy" decoding="async" alt="Style guide, part 3 of 4">
+      <img src="img/style-04.webp" width="4800" height="160" loading="lazy" decoding="async" alt="Style guide, part 4 of 4">
+    </section>
+    <section id="hero" class="board" style="--maxw:780px" aria-label="Hero detail">
+      <img src="img/hero-01.webp" width="1560" height="2400" loading="eager" decoding="async" alt="Hero detail, part 1 of 2">
+      <img src="img/hero-02.webp" width="1560" height="1716" loading="lazy" decoding="async" alt="Hero detail, part 2 of 2">
+    </section>
+</main>
+<footer>Design preview, not the live site. Every Bulgarian string is taken from astromia.eu. Images are pictures of the design boards; pinch or zoom the page to read small type.</footer>
+<script>
+  // one board at a time, chosen by the URL hash, so a link to "#desktop" opens the desktop board
+  var tabs = [].slice.call(document.querySelectorAll('nav a')), boards = [].slice.call(document.querySelectorAll('.board'));
+  function show() {
+    var id = (location.hash || '#mobile').slice(1);
+    if (!document.getElementById(id)) id = 'mobile';
+    boards.forEach(function (b) { b.classList.toggle('on', b.id === id); });
+    tabs.forEach(function (t) { t.classList.toggle('on', t.dataset.tab === id); });
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', show); show();
+</script>
+</body>
+</html>
